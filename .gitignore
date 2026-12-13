@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+artifacts/
+raw/
+public.parquet
+sample_input.jsonl
+*.joblib
+*.npz
+*.gguf
